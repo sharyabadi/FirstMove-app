@@ -1,4 +1,4 @@
-const VERSION = "firstmove-static-7";
+const VERSION = "firstmove-static-8";
 const SCOPE = self.registration.scope;
 const files = ["./","catalog.json","tree.json","manifest.webmanifest","pieces.svg","favicon.svg"].map(p=>new URL(p,SCOPE).href);
 async function cacheOne(cache,url){
